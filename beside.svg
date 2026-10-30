@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Beside: ubicación en tiempo real">
+  <defs>
+    <radialGradient id="g1" cx="0.25" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.8" cy="0.75" r="0.6">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="#0c0b10"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <rect width="1200" height="675" fill="url(#g2)"/>
+  <g transform="translate(90,200)">
+    <circle cx="30" cy="30" r="30" fill="#f472b6"/>
+    <circle cx="68" cy="30" r="30" fill="#a78bfa" stroke="#0c0b10" stroke-width="5"/>
+    <path d="M68 44 l-12 -12 a7 7 0 0 1 12 -8 a7 7 0 0 1 12 8 z" fill="#0c0b10"/>
+    <text x="0" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#ffffff">Beside</text>
+    <text x="0" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#cbc7d6">Ubicación en tiempo real de tu gente</text>
+    <text x="0" y="245" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#cbc7d6">batería · Spotify · lugares · recorridos</text>
+    <g transform="translate(0,285)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">
+      <rect width="104" height="40" rx="20" fill="#02569B"/><text x="52" y="27" text-anchor="middle" fill="#fff">Flutter</text>
+      <rect x="116" width="128" height="40" rx="20" fill="#3ECF8E"/><text x="180" y="27" text-anchor="middle" fill="#0c0b10">Supabase</text>
+      <rect x="256" width="128" height="40" rx="20" fill="#2b2934"/><text x="320" y="27" text-anchor="middle" fill="#fff">MapLibre</text>
+    </g>
+  </g>
+  <g transform="translate(770,70)">
+    <rect width="300" height="540" rx="44" fill="#16151c" stroke="#2f2c3a" stroke-width="4"/>
+    <rect x="16" y="16" width="268" height="508" rx="32" fill="#1d1c24"/>
+    <g opacity="0.9">
+      <path d="M16 140 C90 120 150 190 284 160" stroke="#34313f" stroke-width="16" fill="none"/>
+      <path d="M60 16 C80 160 40 300 120 524" stroke="#34313f" stroke-width="12" fill="none"/>
+      <path d="M16 380 C120 340 200 420 284 360" stroke="#34313f" stroke-width="10" fill="none"/>
+      <path d="M200 16 C190 200 240 320 220 524" stroke="#2a2833" stroke-width="8" fill="none"/>
+    </g>
+    <path d="M110 330 C140 280 170 260 205 215" stroke="#f472b6" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>
+    <circle cx="205" cy="215" r="34" fill="#a78bfa" fill-opacity="0.2"/>
+    <circle cx="205" cy="215" r="16" fill="#a78bfa" stroke="#fff" stroke-width="4"/>
+    <circle cx="110" cy="330" r="34" fill="#f472b6" fill-opacity="0.2"/>
+    <circle cx="110" cy="330" r="16" fill="#f472b6" stroke="#fff" stroke-width="4"/>
+    <g transform="translate(36,410)" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <rect width="228" height="88" rx="20" fill="#26242f"/>
+      <circle cx="40" cy="44" r="20" fill="#a78bfa"/>
+      <text x="72" y="38" font-size="18" font-weight="700" fill="#fff">Llegó a casa</text>
+      <text x="72" y="62" font-size="15" fill="#a6a2b3">🔋 82% · ♪ Spotify</text>
+    </g>
+  </g>
+</svg>

@@ -49,6 +49,20 @@ duan@duanos:~$ whoami
 
 ## 🖥️ Proyectos destacados
 
+<p align="center">
+  <a href="https://duangomez.github.io/Pulso/"><img src="./assets/projects/pulso.webp" alt="Pulso" width="100%" /></a>
+</p>
+
+### 🌆 Pulso · Medellín en vivo <sub>nuevo</sub>
+
+El Valle de Aburrá en un mapa 3D: el Metro y los Metrocables moviéndose según sus horarios reales, la calidad del aire de las estaciones del SIATA y el clima del momento, con una línea de tiempo para repetir el día. Los datos del SIATA se actualizan cada hora con GitHub Actions.
+
+<p><code>React</code> <code>TypeScript</code> <code>MapLibre 3D</code> <code>Vitest</code> <code>GitHub Actions</code> <code>Datos abiertos</code></p>
+
+<a href="https://duangomez.github.io/Pulso/"><b>Abrir Pulso</b></a> · <a href="https://github.com/DuanGomez/Pulso"><b>Código</b></a>
+
+<br/><br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">

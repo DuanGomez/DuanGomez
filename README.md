@@ -1,105 +1,140 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Duan Gómez — Desarrollador de Software Full-Stack" width="100%" />
+<a href="https://duangomez.pages.dev"><img src="./assets/banner.gif" alt="Mi portafolio: un cuarto 3D que entra al monitor" width="100%" /></a>
 
-<br/>
+<sub>👆 Este es mi portafolio: un cuarto en 3D. Baja, entra al monitor y usa <b>DuanOS</b>, el escritorio donde viven mis proyectos.</sub>
 
-<a href="https://duangomez.github.io/Duan-Portafolio/"><img src="https://img.shields.io/badge/Portafolio-0b1020?style=for-the-badge&logo=googlechrome&logoColor=0aa5ff" alt="Portafolio" /></a>
-<a href="https://www.linkedin.com/in/duangr/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=0aa5ff" alt="LinkedIn" /></a>
-<a href="mailto:duangomez8@gmail.com"><img src="https://img.shields.io/badge/Email-0b1020?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="Email" /></a>
-<a href="https://wa.me/573232922041"><img src="https://img.shields.io/badge/WhatsApp-0b1020?style=for-the-badge&logo=whatsapp&logoColor=34d399" alt="WhatsApp" /></a>
-<a href="https://www.instagram.com/dcod.ea/"><img src="https://img.shields.io/badge/Dcodea-0b1020?style=for-the-badge&logo=instagram&logoColor=a855f7" alt="Dcodea" /></a>
+<br/><br/>
+
+<a href="https://duangomez.pages.dev"><img src="https://img.shields.io/badge/Entrar_al_cuarto-ffb45e?style=for-the-badge&logo=threedotjs&logoColor=141127" alt="Entrar al cuarto" /></a>
+<a href="https://www.linkedin.com/in/duangr/"><img src="https://img.shields.io/badge/LinkedIn-4a3f78?style=for-the-badge&logo=linkedin&logoColor=f4efe6" alt="LinkedIn" /></a>
+<a href="mailto:duangomez8@gmail.com"><img src="https://img.shields.io/badge/Email-4a3f78?style=for-the-badge&logo=gmail&logoColor=f4efe6" alt="Email" /></a>
+<a href="https://wa.me/573232922041"><img src="https://img.shields.io/badge/WhatsApp-4a3f78?style=for-the-badge&logo=whatsapp&logoColor=f4efe6" alt="WhatsApp" /></a>
+<a href="https://www.instagram.com/dcod.ea/"><img src="https://img.shields.io/badge/Dcodea-e8467a?style=for-the-badge&logo=instagram&logoColor=f4efe6" alt="Dcodea" /></a>
 
 </div>
 
 <br/>
 
-## 👋 Sobre mí
+## 🌙 Hola, soy Duan
 
-Soy **desarrollador de software full-stack** en Medellín, técnico en Desarrollo de Software (Cesde) y estudiante de **Ingeniería de Software** en el TdeA. Construyo productos de punta a punta: del diseño de la interfaz a la API, la base de datos y el despliegue.
+Desarrollador **full-stack** en Medellín. Técnico en Desarrollo de Software (Cesde) y estudiante de **Ingeniería de Software** en el TdeA. De noche y con café, construyo productos de punta a punta: la interfaz, la API, la base de datos y el despliegue.
 
-- 💼 Trabajé **8 meses en WeSportech** en aplicaciones para el sector deportivo: gestión de eventos, streaming, usuarios y facturación, en proyectos para la **Liga Antioqueña de Fútbol** y **Los Paisitas**.
-- 🚀 Soy fundador de **[Dcodea](https://www.instagram.com/dcod.ea/)**, mi estudio de código y diseño: desarrollo web, software a medida y merch para developers.
-- 🤝 Busco mi próximo reto como desarrollador, remoto o en Medellín.
+```text
+duan@duanos:~$ whoami
+  rol        Desarrollador full-stack · Fundador de Dcodea
+  ciudad     Medellín, Colombia  (abierto a remoto)
+  proyectos  12+ publicados, con demo
+  xp         7 meses en WeSportech · Liga Antioqueña de Fútbol · Los Paisitas
+  stack      Angular · React · TypeScript · Node.js · Java / Spring Boot
+```
+
+- 💼 En **WeSportech** hice apps para el sector deportivo, restaurantes, gimnasios y eventos, y módulos de facturación, con Angular, Node.js, Cosmos DB y Azure DevOps.
+- 🚀 Fundé **[Dcodea](https://www.instagram.com/dcod.ea/)**, mi estudio de código y diseño: desarrollo web, software a medida y merch para developers.
+- 🤝 Busco mi próximo reto como desarrollador.
 
 <br/>
 
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,sass,flutter&perline=8" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,sass,flutter,threejs&perline=9" alt="Frontend" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs,azure&perline=8" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs,py,fastapi,laravel,azure&perline=9" alt="Backend" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,docker,git,github&perline=8" alt="Datos y herramientas" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,docker,git,github,githubactions,vite&perline=9" alt="Datos y herramientas" />
 </p>
-
-| | |
-|---|---|
-| **Frontend** | Angular · React · TypeScript · HTML5 · CSS3 / SASS · Flutter |
-| **Backend** | Java 21 · Spring Boot · Spring Security (JWT) · Node.js · Express · NestJS · Azure Functions · APIs REST · WebSockets / SSE |
-| **Bases de datos** | PostgreSQL · MySQL · SQLite · Cosmos DB · Supabase |
-| **Herramientas** | Git · GitHub Actions · Azure DevOps · Docker · Vitest · Scrum |
 
 <br/>
 
-## 🚀 Proyectos destacados
+## 🖥️ Proyectos destacados
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://duangomez.github.io/Brackit/"><img src="https://raw.githubusercontent.com/DuanGomez/Duan-Portafolio/main/public/projects/brackit.webp" alt="Brackit" /></a>
+      <a href="https://brackit.dcodea-correo.workers.dev/"><img src="./assets/projects/brackit.webp" alt="Brackit" /></a>
       <h3>🏆 Brackit</h3>
-      <p>SaaS multi-tenant de torneos para ligas y clubes: calendario automático sin choques de canchas, llaves, tablas con desempates por deporte, consola de árbitro y marcador en vivo. 7 deportes, roles y planes.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-      <a href="https://duangomez.github.io/Brackit/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Brackit"><b>Código</b></a>
+      <p>SaaS de torneos para ligas, clubes y empresas: sedes, canchas, equipos y árbitros, programación automática de partidos y marcador en vivo por WebSocket. 7 deportes con sus reglas.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>WebSocket</code></p>
+      <a href="https://brackit.dcodea-correo.workers.dev/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Brackit"><b>Código</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://duangomez.github.io/WMS/"><img src="https://raw.githubusercontent.com/DuanGomez/Duan-Portafolio/main/public/projects/wms.webp" alt="WMS" /></a>
+      <a href="https://duangomez.github.io/WMS/"><img src="./assets/projects/wms.webp" alt="WMS" /></a>
       <h3>🛰️ WMS</h3>
-      <p>SaaS de monitoreo de flotas para pymes: mapa en vivo, geocercas dibujadas a mano, alertas de robo y paradas, reportes PDF/Excel y suscripciones. Proyecto en equipo, donde fui Scrum Master.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-        <img src="https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square&logo=azurefunctions&logoColor=white" />
-        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-      </p>
+      <p>Monitoreo de flotas para pymes: vehículos en vivo sobre Medellín, geocercas dibujadas a mano, alertas de robo, desvío y parada, y reportes. Fui Scrum Master del equipo.</p>
+      <p><code>Angular</code> <code>Azure Functions</code> <code>Node.js</code> <code>SQLite</code> <code>Leaflet</code></p>
       <a href="https://duangomez.github.io/WMS/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/WMS"><b>Código</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://duangomez.github.io/Waia/"><img src="https://raw.githubusercontent.com/DuanGomez/Duan-Portafolio/main/public/projects/waia.webp" alt="Waia" /></a>
-      <h3>💬 Waia</h3>
-      <p>Asistente de atención por WhatsApp para negocios: bandeja de conversaciones, motor de reglas propio, catálogo, clientes potenciales, automatizaciones y analíticas.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Signals-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      </p>
-      <a href="https://duangomez.github.io/Waia/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Waia"><b>Código</b></a>
+      <a href="https://vexli-caja.pages.dev/"><img src="./assets/projects/vexli.webp" alt="Vexli" /></a>
+      <h3>🧾 Vexli</h3>
+      <p>Punto de venta para tiendas: se vende con lector de código de barras, se descuenta inventario y la caja se cierra con arqueo. Vitrina pública con pedidos por WhatsApp.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+      <a href="https://vexli-caja.pages.dev/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Vexli"><b>Código</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DuanGomez/Beside"><img src="./beside.svg" alt="Beside" /></a>
+      <a href="https://vellum-citas.pages.dev/"><img src="./assets/projects/vellum.webp" alt="Vellum" /></a>
+      <h3>📅 Vellum</h3>
+      <p>Reservas para barberías, estéticas y consultorios: disponibilidad calculada en el servidor sin dobles reservas, agenda por profesional y recordatorios por WhatsApp.</p>
+      <p><code>Angular</code> <code>TypeScript</code> <code>Laravel</code> <code>PostgreSQL</code></p>
+      <a href="https://vellum-citas.pages.dev/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Vellum"><b>Código</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/Beside/demo/"><img src="./assets/projects/beside.webp" alt="Beside" /></a>
       <h3>📍 Beside</h3>
-      <p>App móvil para ver en tiempo real dónde está tu gente: ubicación en el mapa, batería, canción de Spotify, avisos al llegar o salir de lugares e historial de 30 días.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white" />
-      </p>
-      <a href="https://duangomez.github.io/Beside/"><b>App web</b></a> · <a href="https://github.com/DuanGomez/Beside"><b>Código</b></a>
+      <p>App móvil para Android e iPhone: mapa nocturno con la ubicación de tu gente en tiempo real, su batería y la canción que suena en su Spotify.</p>
+      <p><code>Flutter</code> <code>Dart</code> <code>Supabase</code> <code>MapLibre</code></p>
+      <a href="https://duangomez.github.io/Beside/demo/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Beside"><b>Código</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/Waia/"><img src="./assets/projects/waia.webp" alt="Waia" /></a>
+      <h3>💬 Waia</h3>
+      <p>Asistente que atiende el WhatsApp de un negocio: responde, comparte precios del catálogo y convierte consultas en clientes, con un motor de reglas propio.</p>
+      <p><code>Angular</code> <code>TypeScript</code> <code>Signals</code></p>
+      <a href="https://duangomez.github.io/Waia/"><b>Demo</b></a> · <a href="https://github.com/DuanGomez/Waia"><b>Código</b></a>
     </td>
   </tr>
 </table>
 
+<details>
+<summary><b>➕ Más proyectos</b></summary>
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/Laboratorio-de-Masas/"><img src="./assets/projects/masas.webp" alt="Laboratorio de Masas" /></a>
+      <b>⚛️ Laboratorio de Masas</b> · física interactiva en 3D con Three.js<br/>
+      <a href="https://duangomez.github.io/Laboratorio-de-Masas/">Demo</a> · <a href="https://github.com/DuanGomez/Laboratorio-de-Masas">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/SmartKitchen/"><img src="./assets/projects/smartkitchen.webp" alt="SmartKitchen" /></a>
+      <b>🍳 SmartKitchen</b> · POS para restaurantes con pantallas por estación<br/>
+      <a href="https://duangomez.github.io/SmartKitchen/">Demo</a> · <a href="https://github.com/DuanGomez/SmartKitchen">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/Trainix/"><img src="./assets/projects/trainix.webp" alt="Trainix" /></a>
+      <b>🏋️ Trainix</b> · gestión de gimnasios: membresías, caja y asistencia<br/>
+      <a href="https://duangomez.github.io/Trainix/">Demo</a> · <a href="https://github.com/DuanGomez/Trainix">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://duangomez.github.io/SaaS-Ventas/"><img src="./assets/projects/saas.webp" alt="SaaS Ventas" /></a>
+      <b>🛍️ SaaS Ventas</b> · vitrinas multi-tienda con pedidos por WhatsApp<br/>
+      <a href="https://duangomez.github.io/SaaS-Ventas/">Demo</a> · <a href="https://github.com/DuanGomez/SaaS-Ventas">Código</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
-  <a href="https://duangomez.github.io/Duan-Portafolio/#proyectos"><b>Ver todos los proyectos en mi portafolio →</b></a>
+  <a href="https://duangomez.pages.dev"><b>Ver los 12 proyectos dentro de DuanOS →</b></a>
 </p>
 
 <br/>
@@ -110,6 +145,6 @@ Soy **desarrollador de software full-stack** en Medellín, técnico en Desarroll
 
 Estoy abierto a oportunidades como desarrollador. Escríbeme a **[duangomez8@gmail.com](mailto:duangomez8@gmail.com)** o por **[WhatsApp](https://wa.me/573232922041)**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0aa5ff,55:6c5ce7,100:a855f7&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>

@@ -63,6 +63,20 @@ El Valle de Aburrá en un mapa 3D: el Metro y los Metrocables moviéndose según
 
 <br/><br/>
 
+<p align="center">
+  <a href="https://duangomez.github.io/Cuenta/"><img src="./assets/projects/cuenta.webp" alt="Cuenta" width="100%" /></a>
+</p>
+
+### 🧾 Cuenta · facturación simple <sub>nuevo</sub>
+
+Facturación para pequeños negocios en Colombia, en 3 pasos: cliente, productos y enviar. Calcula el IVA por tarifa, genera el CUFE con SHA-384 como pide la DIAN (en ambiente de pruebas), valida el dígito de verificación del NIT y lleva quién te debe, con reportes y PDF.
+
+<p><code>React</code> <code>TypeScript</code> <code>Vitest</code> <code>Accesible</code> <code>GitHub Actions</code></p>
+
+<a href="https://duangomez.github.io/Cuenta/"><b>Abrir Cuenta</b></a> · <a href="https://github.com/DuanGomez/Cuenta"><b>Código</b></a>
+
+<br/><br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
